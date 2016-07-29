@@ -1,0 +1,1 @@
+Specific usage in Wordpress.
